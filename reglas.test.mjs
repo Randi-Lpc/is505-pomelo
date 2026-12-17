@@ -17,7 +17,7 @@ test('Una sesión debe pertenecer a un proyecto existente (relación sessions.pr
 
 test('La duración de una sesión debe ser un entero entre 1 y 1440 minutos', () => {
   for (const minutes of [0, 1441, 30.5]) assert.ok(validate(datos({minutes})), 'debió rechazar ' + minutes)
-  for (const minutes of [1, 1440]) assert.equal(validate(datos({minutes})), undefined)
+  for (const minutes of [1, 1441]) assert.equal(validate(datos({minutes})), undefined)
 })
 
 test('La fecha de la sesión debe existir en el calendario', () => {
